@@ -1,0 +1,18 @@
+# CashScroller Reviews Hub
+
+> CashScroller Reviews Hub rates CashScroller 2.7/5: value 3.5, usability 3.5, refund 4, transparency 1.5, marketing honesty 1. Independent; affiliate-funded.
+
+## Facts (checked 10 December 2026)
+- Overall 2.7/5: a plausible AI posting tool with a refund window, undermined by money-focused marketing and limited transparency.
+- Reported $67 one-time; no monthly fees per vendor.
+- 60-day refund from account creation.
+- Some testimonials used paid actors (vendor disclaimer); no creator named.
+- Alternatives: established social media schedulers, some with free tiers, and platforms' own scheduling tools.
+
+## Pages
+- [Home](https://cashscroller-reviews.vercel.app/): Independent CashScroller review hub: our 2.7/5 score, pros and cons, common complaints, comparison with other scheduling tools, and who should skip it.
+- [Full review](https://cashscroller-reviews.vercel.app/cashscroller-review/): Our full CashScroller review: scores for value, usability, refund, transparency and marketing honesty, and who it suits.
+- [Is it worth it?](https://cashscroller-reviews.vercel.app/is-cashscroller-worth-it/): Is CashScroller worth buying? Our answer for five goals, from saving time on posts to making money online, and when to spend your money elsewhere.
+- [Complaints](https://cashscroller-reviews.vercel.app/cashscroller-complaints/): Common CashScroller concerns: expecting income, misleading ads, unclear platforms, refund timing and lookalike offers, and how to avoid each one.
+- [Vs other tools](https://cashscroller-reviews.vercel.app/cashscroller-vs-scheduling-tools/): How CashScroller compares with established social media schedulers and built-in platform scheduling: pricing model, transparency, AI help and track record.
+- [FAQ](https://cashscroller-reviews.vercel.app/faq/): Questions about our CashScroller review: the score, whether other reviews are real, whether it's a scam, and how the score could change.
